@@ -55,8 +55,8 @@ SPEC says : ENG-STD-008 §2.2, check `tests` (MUST): automated tests.
 Code does : No tests at 1340fa7. Nothing checks that index.html is factory-protocol.html in its document wrapper (README.md says it is), or that the page's stations and transitions match contextos factory/protocol/state-machine.
 Severity  : HIGH — rule b, OpenSSF Best Practices MUST `test` (proposed; the governor confirms that it applies to a documentation-only project, which ENG-DEC-008 left `not assessed`. DECISION-002's TEST gate is the equivalent process ENG-DEC-015 Q-002 allows).
 Impact    : The page can drift from the factory it describes, or from its own source file, without anyone noticing.
-Fix       : tests/ run in CI: the wrapper check, and the page's transitions against a pinned copy of the contextos state machine (DECISION-002, TEST gate).
-When      : CI change. Resolved when DECISION-002 is ACCEPTED and the first tests/ check runs in CI.
+Fix       : tests/ run in CI as required checks: tests/test_page.py holds the page's structure, stations and gates (#19) and tests/test_origins.py the origins it loads (#20). Still missing: the page's transitions against a pinned copy of the contextos state machine (DECISION-002, TEST gate). The wrapper check is gone: index.html is the only page file (DECISION-008).
+When      : The CI change is done (#6): tests/ run in CI as required checks. Resolved when DECISION-002 is ACCEPTED.
 Status    : OPEN
 Anchor    : #3
 
