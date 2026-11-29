@@ -13,8 +13,8 @@ View it live at https://praveenprk.github.io/factory-protocol/ or open
 
 - **The line:** ten stations, forward only:
   `INTAKE → RFC → SPEC → DESIGN → TEST → CODE → CI-CHECK → REFACTOR → DOC-REVIEW → DOC-UPDATE → CLOSED`
-- **The line controller:** `factory/supervisor.sh`, a shell-only gate enforcer
-  (routing sheet, release check, sha256 artifact integrity)
+- **The line controller:** the supervisor in the factory source, a shell-only
+  gate enforcer (routing sheet, release check, sha256 artifact integrity)
 - **Floor rules:** serialization, context isolation (DECISION-019), artifact
   compression, adversarial critic, anchored commits
 - **Batch record:** the manufacturing Electronic Batch Record and
