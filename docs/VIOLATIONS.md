@@ -27,6 +27,7 @@
 | V-ENG-006-01 | ENG-STD-006 §1 | registers | MEDIUM | RESOLVED |
 | V-ENG-005-01 | ENG-STD-005 §6.1 | agents | MEDIUM | RESOLVED |
 | V-ENG-005-02 | ENG-STD-005 §1.3, §1.5 | commit_check | MEDIUM | RESOLVED |
+| V-ENG-001-01 | ENG-STD-001 §3.1 | dates | MEDIUM | OPEN |
 
 ---
 
@@ -130,3 +131,13 @@ When      : CI change, then the governor's ruleset change.
 Status    : RESOLVED — 2026-11-27, GitHub API evidence read by the reviewer: active ruleset `factory-protocol-ruleset` (id 27276808, default branch) and active ruleset `stable-integrity` (id 28107503, `refs/heads/stable`) each require `GitGuardian Security Checks`, `lint`, `test`, `links`, `commit-check / check`, and `commit-check / questions`.
             History: PARTIALLY_RESOLVED — 2026-11-24, fba350e (#6): .github/workflows/commit-check.yml calls the shared check pinned to eng-principles 8613443. Not yet required by the ruleset (V-ENG-008-04).
 Anchor    : DECISION-001
+
+### V-ENG-001-01
+SPEC says : ENG-STD-001 §3.1 — Dates MUST be ISO 8601 (`YYYY-MM-DD`).
+Code does : The visible page uses month-only dates `2026-05` and `2026-11` (`index.html:841,862`).
+Severity  : MEDIUM — rule c, eng-principles' own rule; it changes no behaviour of the page.
+Impact    : These page dates do not meet the specified date format.
+Fix       : Replace both month-only dates with full ISO 8601 dates supported by the source.
+When      : This change.
+Status    : OPEN
+Anchor    : ENG-STD-001
