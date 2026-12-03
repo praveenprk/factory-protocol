@@ -12,8 +12,16 @@ ROOT = Path(__file__).resolve().parent.parent
 
 # Q-004 A: public-facing text says "the factory source" instead of naming
 # private paths. The registers under docs/ record history and keep their
-# mentions (Q-004 A), so they are not checked here.
-FILES = ["README.md", "CONTRIBUTING.md", "SECURITY.md"]
+# mentions (Q-004 A), so they are not checked here. AGENTS.md keeps the
+# contextos source list for agents with access (Q-004 A) and is not checked here.
+FILES = [
+    "README.md",
+    "CONTRIBUTING.md",
+    "SECURITY.md",
+    ".github/ISSUE_TEMPLATE/correction.yml",
+    ".github/ISSUE_TEMPLATE/page_problem.yml",
+    ".github/pull_request_template.md",
+]
 
 # "factory/" as a path (README's old `factory/supervisor.sh`). Word-start so
 # "factory-protocol" never matches.
