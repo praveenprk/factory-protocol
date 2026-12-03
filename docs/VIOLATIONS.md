@@ -138,6 +138,6 @@ Code does : The visible page uses month-only dates `2026-05` and `2026-11` (`ind
 Severity  : MEDIUM — rule c, eng-principles' own rule; it changes no behaviour of the page.
 Impact    : These page dates do not meet the specified date format.
 Fix       : Replace both month-only dates with full ISO 8601 dates supported by the source.
-When      : This change.
+When      : With the next change to index.html.
 Status    : OPEN
 Anchor    : ENG-STD-001
