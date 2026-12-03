@@ -74,7 +74,7 @@ Reason  : ENG-STD-002 §5.4 requires a documentation-only project to record
           what moves it up maturity levels (ENG-STD-009; #3).
 Risk    : Most facts on the page are prose. Until tests cover them, only
           review checks that they match contextos.
-Status  : PROPOSED (the trivial class is the governor's to decide, ENG-STD-002 §3.2)
+Status  : ACCEPTED (governor, 2026-12-02, first-hand to the master reviewer session)
 
 ---
 
@@ -256,4 +256,4 @@ Reason  : The governor asked for a cleanup of unnecessary files, content
 Risk    : A contributor without contextos access can't produce the source
           a correction needs (DECISION-002). This was so before; the
           templates now say so less specifically.
-Status  : PROPOSED
+Status  : ACCEPTED (governor, 2026-12-02, first-hand to the master reviewer session)
