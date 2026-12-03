@@ -19,7 +19,7 @@
 |----|----------|-------------|----------|--------|
 | V-ENG-008-01 | ENG-STD-008 `contributing` | contributing | HIGH | RESOLVED |
 | V-ENG-008-02 | ENG-STD-008 `security` | security | HIGH | RESOLVED |
-| V-ENG-008-03 | ENG-STD-008 `tests` | tests | HIGH | OPEN (tests/ in CI; awaits DECISION-002) |
+| V-ENG-008-03 | ENG-STD-008 `tests` | tests | HIGH | RESOLVED — 2026-12-04, 6aa6ec7 (#30) |
 | V-ENG-004-01 | ENG-STD-004 §6.1 | fmt_lint | HIGH | RESOLVED |
 | V-ENG-008-04 | ENG-STD-008 `required` | required | HIGH | RESOLVED |
 | V-ENG-008-05 | ENG-STD-008 `dependabot` | dependabot | HIGH | RESOLVED |
@@ -58,7 +58,7 @@ Severity  : HIGH — rule b, OpenSSF Best Practices MUST `test` (proposed; the g
 Impact    : The page can drift from the factory it describes, or from its own source file, without anyone noticing.
 Fix       : tests/ run in CI as required checks: tests/test_page.py holds the page's structure, stations and gates (#19) and tests/test_origins.py the origins it loads (#20). Still missing: the page's transitions against a pinned copy of the contextos state machine (DECISION-002, TEST gate). The wrapper check is gone: index.html is the only page file (DECISION-008).
 When      : The CI change is done (#6): tests/ run in CI as required checks. Resolved when DECISION-002 is ACCEPTED.
-Status    : OPEN
+Status    : RESOLVED — 2026-12-04, ddaa6c4 (DECISION-002 accepted in #30)
 Anchor    : #3
 
 ### V-ENG-004-01
