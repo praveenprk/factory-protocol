@@ -27,7 +27,7 @@
 | V-ENG-006-01 | ENG-STD-006 §1 | registers | MEDIUM | RESOLVED |
 | V-ENG-005-01 | ENG-STD-005 §6.1 | agents | MEDIUM | RESOLVED |
 | V-ENG-005-02 | ENG-STD-005 §1.3, §1.5 | commit_check | MEDIUM | RESOLVED |
-| V-ENG-001-01 | ENG-STD-001 §3.1 | dates | MEDIUM | OPEN |
+| V-ENG-001-01 | ENG-STD-001 §3.1 | dates | MEDIUM | RESOLVED — 2026-12-04, fddbddc (#35) |
 
 ---
 
@@ -134,10 +134,10 @@ Anchor    : DECISION-001
 
 ### V-ENG-001-01
 SPEC says : ENG-STD-001 §3.1 — Dates MUST be ISO 8601 (`YYYY-MM-DD`).
-Code does : The visible page uses month-only dates `2026-05` and `2026-11` (`index.html:841,862`).
+Code does : `index.html:841,862` now uses full ISO dates `2026-05-21` and `2026-11-08` (fix commit `fddbddc`, PR #35).
 Severity  : MEDIUM — rule c, eng-principles' own rule; it changes no behaviour of the page.
 Impact    : These page dates do not meet the specified date format.
-Fix       : Replace both month-only dates with full ISO 8601 dates supported by the source.
-When      : With the next change to index.html.
-Status    : OPEN
+Fix       : Replaced both month-only dates with full ISO 8601 dates supported by the source (fddbddc, #35).
+When      : 2026-12-04 (#35).
+Status    : RESOLVED — 2026-12-04, fddbddc (#35).
 Anchor    : ENG-STD-001
