@@ -60,6 +60,13 @@ class StationsMatchTheLine(unittest.TestCase):
 
 
 class PageReferences(unittest.TestCase):
+    def test_decision_pill_dates_use_full_iso_8601_format(self):
+        dates = re.findall(r'<span class="pill [^"]+">DECISION-\d+ · ([^<]+)</span>', PAGE)
+        self.assertTrue(dates, "no decision pill dates found")
+        for date in dates:
+            with self.subTest(date=date):
+                self.assertIsNotNone(re.fullmatch(r"\d{4}-\d{2}-\d{2}", date))
+
     def test_every_in_page_link_has_a_target(self):
         ids = set(re.findall(r'\bid="([^"]+)"', PAGE))
         for target in re.findall(r'href="#([^"]+)"', PAGE):
