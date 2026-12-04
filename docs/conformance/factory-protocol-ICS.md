@@ -5,7 +5,7 @@ standards (ENG-STD-006). Vocabulary: `conformant` / `partial` / `not yet` /
 `n/a` / `not assessed`. Nothing is `conformant` without evidence. A `not
 assessed` row states why, and what assessing it needs (ENG-DEC-015).
 
-Date of last update: 2026-11-29
+Date of last update: 2026-12-04
 Baseline: main fba350e (#4, #5, #6 merged). eng-principles audit (audit/audit.py at 86d9e76, kinds `docs`) run 2026-11-24T21:12Z against fba350e: MUST 12 of 14, SHOULD 5 of 6.
 
 ## What this project is
